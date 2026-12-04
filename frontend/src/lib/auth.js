@@ -21,7 +21,7 @@ export const AuthProvider = ({ children }) => {
         const token = localStorage.getItem('token');
         if (token) {
           // Attempt to get user profile from backend
-          const response = await fetch('https://todo-full-stack-web-application-with-neon-db-production.up.railway.app/api/user/profile', {
+          const response = await fetch('https://todo-full-stack-web-application-with-neon-d-production-599d93b0.up.railway.app/api/user/profile', {
             headers: {
               'Authorization': `Bearer ${token}`,
               'Content-Type': 'application/json',
